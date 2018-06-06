@@ -1,2 +1,2 @@
-Welcome to the SpeedDate wiki! (Currently under construction)
+Welcome to the SpeedDate wiki! (Under construction)
 
