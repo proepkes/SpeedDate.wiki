@@ -16,6 +16,8 @@
 
 5. Start a new **PowerShell**, cd to the repositories root folder. Step 1 should've created a new directory named "**Deploy\Server**". Start the server with the **dotnet**-command:
 
+![Path](https://i.imgur.com/bdYFRFY.png)
+
 ![StartServer](https://i.imgur.com/Atd2opU.png)
 
 6. Do the same for the **Spawner**:
