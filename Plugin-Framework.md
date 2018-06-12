@@ -11,27 +11,17 @@ Plugins extend the functionality of the server. For every server-plugin there sh
 
 Create a new class that inherits from **SpeedDateServerPlugin**:
 
-`
-namespace SpeedDate.ServerPlugins
-{
     class ExampleServerPlugin : SpeedDateServerPlugin
     {
     }
-}
-`
 
 ## Create a Client-Plugin
 
 Create a new class that inherits from **SpeedDateClientPlugin**:
 
-`
-namespace SpeedDate.ClientPlugins
-{
     class ExampleClientPlugin: SpeedDateClientPlugin
     {
     }
-}
-`
 
 ## Overwrite "Loaded"-method
 
@@ -39,19 +29,19 @@ ServerPlugins have access to the field **Server** and ClientPlugins have access 
 
 Example for a ServerPlugin:
 
-public override void Loaded(IPluginProvider pluginProvider)
-{
-    Server.PeerConnected += ServerOnPeerConnected;
-}
+    public override void Loaded(IPluginProvider pluginProvider)
+    {
+        Server.PeerConnected += ServerOnPeerConnected;
+    }
 
 ### Reference to other plugins
 
 If the plugin requires to call methods from other plugins (for example: AuthenticationPlugin requires methods from the DatabasePlugin), the Loaded-method passes an IPluginProvider which can resolve other plugins:
 
-public override void Loaded(IPluginProvider pluginProvider)
-{
-    `_database = pluginProvider.Get<MyDatabasePlugin>();`
-}
+    public override void Loaded(IPluginProvider pluginProvider)
+    {
+        _database = pluginProvider.Get<MyDatabasePlugin>();
+    }
 
 ## Custom configuration
 
