@@ -44,7 +44,7 @@ public override void Loaded(IPluginProvider pluginProvider)
     Server.PeerConnected += ServerOnPeerConnected;
 }
 
-# Reference to other plugins
+### Reference to other plugins
 
 If your plugin requires to call methods from other plugins (for example: AuthenticationPlugin requires methods from the DatabasePlugin), the Loaded-method provides you with a IPluginProvider which resolves the Plugin for you:
 
