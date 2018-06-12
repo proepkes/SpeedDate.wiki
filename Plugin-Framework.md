@@ -57,11 +57,11 @@ public override void Loaded(IPluginProvider pluginProvider)
 
 To make the plugin configurable through the Xml-Configuration, add a new class that holds the configurable variables and the attribute **PluginConfiguration** to it:
 
-[PluginConfiguration(typeof(ExamplePlugin))]
-class MyPluginConfig
-{
-    public bool SettingWhatever { get; set; }
-}
+    [PluginConfiguration(typeof(ExamplePlugin))]
+    class MyPluginConfig
+    {
+        public bool SettingWhatever { get; set; }
+    }
 
 Next, get your configuration inside the plugin by calling SpeedDateConfig.Get<>(). You can do this in the constructor:
 
