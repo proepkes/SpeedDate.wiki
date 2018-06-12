@@ -1,5 +1,3 @@
-This page is work in progress.
-
 ### Preface
 SpeedDate looks for every class that implements the interface **IPlugin** in every dll-file that is inside the executing directory. That means: if you make a separate project for your plugins, you have to copy the resulting dll-file into the SpeedDate-directory.
 
@@ -47,12 +45,16 @@ If the plugin requires to call methods from other plugins (for example: Authenti
 
 To make the plugin configurable through the Xml-Configuration, add a new class that holds the configurable variables and the attribute **PluginConfiguration** to it:
 
-    [PluginConfiguration(typeof(ExamplePlugin))]
-    class MyPluginConfig
+    [PluginConfiguration(typeof(ExampleServerPlugin))]
+    class MyServerPluginConfig
     {
         public bool SettingWhatever { get; set; }
     }
 
-Next, get your configuration inside the plugin by calling SpeedDateConfig.Get<>(). You can do this in the constructor:
+Next, get your configuration inside the plugin by calling `SpeedDateConfig.Get<>()`. You can do this in the constructor:
 
     _config = SpeedDateConfig.Get<MyPluginConfig>();
+
+To configure the plugin, add the corresponding tag inside the *.xml-configuration:
+
+    <ExampleServerPlugin SettingWhatever="false"/>
