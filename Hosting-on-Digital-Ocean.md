@@ -1,0 +1,1 @@
+1. https://www.microsoft.com/net/download/linux-package-manager/ubuntu18-04/sdk-current
