@@ -50,7 +50,7 @@ If your plugin requires to call methods from other plugins (for example: Authent
 
 public override void Loaded(IPluginProvider pluginProvider)
 {
-    _database = pluginProvider.Get<MyDatabasePlugin>();
+    `_database = pluginProvider.Get<MyDatabasePlugin>();`
 }
 
 ## Custom configuration
