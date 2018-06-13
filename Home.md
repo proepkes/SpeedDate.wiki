@@ -2,7 +2,7 @@ Welcome to the SpeedDate wiki!
 
 The solution consists of the following projects:
 
-* **SpeedDate** - Common functionality for Server and Client like IoC-kernel and configuration-manager.
+* **SpeedDate** - Common functionality for Server and Client, like IoC-kernel and configuration-manager.
 
 ### Server
 * SpeedDate.**Server** - Handles peer-connections and dispatches messages to the server-plugins
