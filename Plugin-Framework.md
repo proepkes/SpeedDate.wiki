@@ -58,3 +58,11 @@ Next, get your configuration inside the plugin by calling `SpeedDateConfig.Get<>
 To configure the plugin, add the corresponding tag inside the *.xml-configuration:
 
     <ExampleServerPlugin SettingWhatever="false"/>
+
+## Additional dependencies
+
+If, for example, the plugin should write log-entries, simply add the following line to the plugin and SpeedDate will handle the rest for you:
+
+    [Inject] private ILogger logger;
+
+Please note that injected properties are initialized **after** the constructor.
