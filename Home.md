@@ -1,2 +1,22 @@
-Welcome to the SpeedDate wiki! (Under construction)
+Welcome to the SpeedDate wiki!
 
+The solution consists of the following projects:
+
+* **SpeedDate** - Common functionality for Server and Client like IoC-kernel and configuration-manager.
+
+### Server
+* SpeedDate.**Server** - Handles peer-connections and dispatches messages to the server-plugins
+* SpeedDate.Server.**ServerPlugins** - All serverplugins, e.g.: Auth, Profiles, Matchmaking, Lobbies...
+* SpeedDate.Server.**Console** - The actual Server-Console-Application
+
+### Client
+* SpeedDate.**Client** - Connects to the server and dispatches messages to the client-plugins
+* SpeedDate.Client.**ClientPlugins** - Common types for client-plugins
+* SpeedDate.Client.ClientPlugins.**Peer** - All client-plugins for a peer. Your game-client should make use of these
+* SpeedDate.Client.ClientPlugins.**GameServer** - All plugins for the game-server, e.g. to register itself to the master
+* SpeedDate.Client.Spawner.**Console** - The actual Spawner-Console-Application
+* SpeedDate.Client.ClientPlugins.**Spawner** - All plugins for the spawner
+
+### Examples
+* SpeedDate.Client.Console.**Example** - Example game-client
+* **ConsoleGame** - Example game-server
