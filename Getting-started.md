@@ -1,6 +1,6 @@
 ## Overview
 
-To be able to start a client or server, the directory should at least consist of the following assemblies:
+To be able to start a client or server, the directory should at least contain the following assemblies:
 
 # Server
 
