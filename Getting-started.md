@@ -2,14 +2,14 @@
 
 To be able to start a client or server, the directory should at least consist of the following assemblies:
 
-#Server
+# Server
 
 * SpeedDate.dll
 * SpeedDate.Server.dll
 * SpeedDate.Server.Console.dll
 * SpeedDate.ServerPlugins.dll
 
-#Client
+# Client
 
 * SpeedDate.dll
 * SpeedDate.Client.dll
