@@ -34,7 +34,7 @@ Example for a ServerPlugin:
 
 ### Reference to other plugins
 
-If the plugin requires to call methods from other plugins (for example: AuthenticationPlugin requires methods from the DatabasePlugin), the Loaded-method passes an IPluginProvider which can resolve other plugins:
+If the plugin requires to call methods from other plugins (for example: AuthenticationPlugin requires methods from the DatabasePlugin), the Loaded-method passes an IPluginProvider which is able to resolve other plugins:
 
     public override void Loaded(IPluginProvider pluginProvider)
     {
@@ -43,7 +43,7 @@ If the plugin requires to call methods from other plugins (for example: Authenti
 
 ## Custom configuration
 
-To make the plugin configurable through the Xml-Configuration, add a new class that holds the configurable variables and the attribute **PluginConfiguration** to it:
+To make the plugin configurable through the Xml-Configuration, add a new class that holds the configurable variables and attach the attribute **PluginConfiguration** to it:
 
     [PluginConfiguration(typeof(ExampleServerPlugin))]
     class MyServerPluginConfig
