@@ -1,3 +1,21 @@
+## Overview
+
+To be able to start a client or server, the directory should at least consist of the following assemblies:
+
+#Server
+
+* SpeedDate.dll
+* SpeedDate.Server.dll
+* SpeedDate.Server.Console.dll
+* SpeedDate.ServerPlugins.dll
+
+#Client
+
+* SpeedDate.dll
+* SpeedDate.Client.dll
+* SpeedDate.ClientPlugins.dll
+* SpeedDate.Client.Console.Example (replace this with your game-client)
+
 ## 1. Build the MasterServer
 
 Right-click on project "**SpeedDate.Server.Console**" and select "**Publish...**", then click the **Publish**-button
