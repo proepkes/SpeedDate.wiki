@@ -1,7 +1,6 @@
-Welcome to the SpeedDate wiki!
+Welcome to the SpeedDate wiki! This solution consists of the following projects:
 
-The solution consists of the following projects:
-
+### Common
 * **SpeedDate** - Common functionality for Server and Client, like IoC-kernel and configuration-manager.
 
 ### Server
