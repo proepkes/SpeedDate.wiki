@@ -6,8 +6,8 @@ To be able to start a client or server, the directory should at least contain th
 
 * SpeedDate.dll
 * SpeedDate.Server.dll
-* SpeedDate.Server.Console.dll
 * SpeedDate.ServerPlugins.dll
+* SpeedDate.Server.Console.dll
 
 # Client
 
