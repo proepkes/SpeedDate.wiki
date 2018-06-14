@@ -7,14 +7,14 @@ To be able to start a client or server, the directory should at least contain th
 * SpeedDate.dll
 * SpeedDate.Server.dll
 * SpeedDate.ServerPlugins.dll
-* SpeedDate.Server.Console.dll
+* SpeedDate.Server.Console.dll (dotnet executable)
 
 # Client
 
 * SpeedDate.dll
 * SpeedDate.Client.dll
 * SpeedDate.ClientPlugins.dll
-* SpeedDate.Client.Console.Example (replace this with your game-client)
+* SpeedDate.Client.Console.Example.dll (dotnet executable, replace this with your game-client)
 
 ## 1. Build the MasterServer
 
