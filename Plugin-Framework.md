@@ -3,7 +3,7 @@ SpeedDate looks for every class that implements the interface **IPlugin** in eve
 
 # Writing a custom Plugin
 
-Plugins extend the functionality of the server. For every server-plugin there should exist a corresponding client-plugin to access the server-functionality. It is good practice to place server- and client-plugins into separate projects.
+Plugins extend the functionality of the server. For every server-plugin there should exist a corresponding client-plugin to access the server-functionality. **It is good practice to place server- and client-plugins into separate projects.**
 
 ## Create a Server-Plugin
 
@@ -23,7 +23,7 @@ Create a new class that inherits from **SpeedDateClientPlugin**:
 
 ## Overwrite "Loaded"-method
 
-ServerPlugins have access to the field **Server** and ClientPlugins have access to the field **Connection** to call several methods or subscribe to events of your interest. These fields are not inizialized before **Loaded** was not called, so do **NOT** use them in the constructor.
+ServerPlugins have access to the field **Server** and ClientPlugins have access to the field **Connection** to call several methods or to subscribe to events of your interest. Any fields that are injected by the [Inject]-attribute will not be initialized before **Loaded** was not called, so do **NOT** use them in the constructor. **It is good practice to avoid any constructor-logic for plugins.**
 
 Example for a ServerPlugin:
 
