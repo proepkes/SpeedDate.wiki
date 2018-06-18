@@ -43,21 +43,22 @@ If the plugin requires to call methods from other plugins (for example: Authenti
 
 ## Custom configuration
 
-To make the plugin configurable through the Xml-Configuration, add a new class that holds the configurable variables and attach the attribute **PluginConfiguration** to it:
+To make the plugin configurable through the Xml-Configuration, add a new class that holds the configurable variables and implement the **IConfig**-interface:
 
-    [PluginConfiguration(typeof(ExampleServerPlugin))]
-    class MyServerPluginConfig
+    class MyServerPluginConfig : IConfig
     {
         public bool SettingWhatever { get; set; }
     }
 
-Next, get your configuration inside the plugin by calling `SpeedDateConfig.Get<>()`. You can do this in the constructor:
+Next, get your configuration inside the plugin by add the corresponding field and appy the [Inject]-attribute to it:
 
-    _config = SpeedDateConfig.Get<MyPluginConfig>();
+    [Inject] private MyServerPluginConfig _config;
 
 To configure the plugin, add the corresponding tag inside the *.xml-configuration:
 
-    <ExampleServerPlugin SettingWhatever="false"/>
+    <MyServerPluginConfig SettingWhatever="false"/>
+
+You can also configure your plugins from within the code, see "SpeedDate.Client.Spawner.Console" for an example.
 
 ## Additional dependencies
 
