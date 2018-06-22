@@ -66,4 +66,4 @@ If, for example, the plugin should write log-entries, simply add the following l
 
     [Inject] private ILogger logger;
 
-Please note that properties are injected **after** the constructor.
+Please note that properties are injected **after** the constructor was called.
