@@ -1,15 +1,15 @@
-## Overview
+# Overview
 
 To be able to start a client or server, the directory should at least contain the following assemblies:
 
-# Server
+## Server
 
 * SpeedDate.dll
 * SpeedDate.Server.dll
 * SpeedDate.ServerPlugins.dll
 * SpeedDate.Server.Console.dll (dotnet executable)
 
-# Client
+## Client
 
 * SpeedDate.dll
 * SpeedDate.Client.dll
