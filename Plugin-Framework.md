@@ -1,4 +1,4 @@
-### Preface
+# Preface
 SpeedDate looks for every class that implements the interface **IPlugin** in every dll-file that is inside the executing directory. That means: if you make a separate solution for your plugins, you have to copy the resulting dll-file into the SpeedDate-directory.
 
 # Writing a custom Plugin
