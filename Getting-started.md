@@ -5,13 +5,13 @@
 
 The EchoPlugin provides a simple examples which echoes and incoming string back to the client. A simple usage of the EchoPlugin can be found in the class "TestEcho".
 
-# Instantiate a server & configure with file
+## Instantiate a server with configuration-file
 
     var server = new SpeedDateServer();
     server.Start(new FileConfigProvider("ServerConfig.xml")); 
 
 
-# Instantiate a client & configure with file
+## Instantiate a client with configuration-file
 
     var client = new SpeedDateClient();
     client.Started += () => { /* client connected, dome something */}; 
