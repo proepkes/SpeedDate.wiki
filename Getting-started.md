@@ -17,3 +17,23 @@ The EchoPlugin provides a simple examples which echoes and incoming string back 
     client.Started += () => { /* client connected, dome something */}; 
     client.Start("ClientConfig.xml");
  
+
+
+## Custom configuration
+
+To make the plugin configurable through the Xml-Configuration, add a new class that holds the configurable variables and implement the **IConfig**-interface:
+
+    class MyServerPluginConfig : IConfig
+    {
+        public bool SettingWhatever { get; set; }
+    }
+
+Next, get your configuration inside the plugin by add the corresponding field and appy the [Inject]-attribute to it:
+
+    [Inject] private MyServerPluginConfig _config;
+
+To configure the plugin, add the corresponding tag inside the *.xml-configuration:
+
+    <MyServerPluginConfig SettingWhatever="false"/>
+
+You can also configure your plugins from within the code, see "SpeedDate.Client.Spawner.Console" for an example.
