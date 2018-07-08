@@ -21,14 +21,14 @@ The EchoPlugin provides a simple examples which echoes and incoming string back 
 
 ## Custom configuration
 
-To make the plugin configurable through the Xml-Configuration, add a new class that holds the configurable variables and implement the **IConfig**-interface:
+To make a plugin configurable through Xml-Configuration, add a new class that holds the configurable variables and let it implement **IConfig**-interface:
 
     class MyServerPluginConfig : IConfig
     {
         public bool SettingWhatever { get; set; }
     }
 
-Next, get your configuration inside the plugin by add the corresponding field and appy the [Inject]-attribute to it:
+Next, inside the plugin add the corresponding field and apply the [Inject]-attribute to it:
 
     [Inject] private MyServerPluginConfig _config;
 
