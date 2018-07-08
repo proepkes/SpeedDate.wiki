@@ -28,7 +28,7 @@ To make a plugin configurable through Xml-Configuration, add a new class that ho
         public bool SettingWhatever { get; set; }
     }
 
-Next, inside the plugin add the corresponding field and apply the [Inject]-attribute to it:
+Add a field to the plugin and apply the [Inject]-attribute to it:
 
     [Inject] private MyServerPluginConfig _config;
 
