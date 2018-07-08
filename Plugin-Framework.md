@@ -38,25 +38,6 @@ If the plugin requires to call methods from other plugins (for example: Authenti
 
     [Inject] private readonly AuthPlugin _auth;
 
-## Custom configuration
-
-To make the plugin configurable through the Xml-Configuration, add a new class that holds the configurable variables and implement the **IConfig**-interface:
-
-    class MyServerPluginConfig : IConfig
-    {
-        public bool SettingWhatever { get; set; }
-    }
-
-Next, get your configuration inside the plugin by add the corresponding field and appy the [Inject]-attribute to it:
-
-    [Inject] private MyServerPluginConfig _config;
-
-To configure the plugin, add the corresponding tag inside the *.xml-configuration:
-
-    <MyServerPluginConfig SettingWhatever="false"/>
-
-You can also configure your plugins from within the code, see "SpeedDate.Client.Spawner.Console" for an example.
-
 ## Additional dependencies
 
 If, for example, the plugin should write log-entries, simply add the following line to the plugin and SpeedDate will handle the rest for you:
