@@ -3,7 +3,7 @@ SpeedDate looks for every class that implements the interface **IPlugin** in eve
 
 ## Writing a custom Plugin
 
-Plugins extend the functionality of the server. For every server-plugin there should exist a corresponding client-plugin to access the server-functionality. **It is good practice to place server- and client-plugins into separate projects.**
+Plugins extend the functionality of the server. For every server-plugin there should exist a corresponding client-plugin to access the server-functionality. **It is good practice to place server- and client-plugin-classes into separate projects.**
 
 ## Create a Server-Plugin
 
