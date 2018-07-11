@@ -8,6 +8,7 @@ The EchoPlugin provides a simple examples which echoes and incoming string back 
 ## Instantiate a server with configuration-file
 
     var server = new SpeedDateServer();
+    server .Started += () => { /* server ready, dome something */}; 
     server.Start(new FileConfigProvider("ServerConfig.xml")); 
 
 
