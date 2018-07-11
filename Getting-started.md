@@ -15,7 +15,7 @@ The EchoPlugin provides a simple examples which echoes and incoming string back 
 
     var client = new SpeedDateClient();
     client.Started += () => { /* client connected, dome something */}; 
-    client.Start("ClientConfig.xml");
+    client.Start(new FileConfigProvider("ServerConfig.xml"));
  
 
 
