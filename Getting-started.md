@@ -2,6 +2,7 @@
 1. Open "SpeedDate.sln" in Visual Studio
 1. Set "SpeedDate.Server.Console" as your startup-project
 1. Hit F5
+1. Congratulations, you are now running the fully-featured SpeedDate Masterserver
 
 The EchoPlugin provides a simple examples which echoes and incoming string back to the client. A simple usage of the EchoPlugin can be found in the class "TestEcho".
 
