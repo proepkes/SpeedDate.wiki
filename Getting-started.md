@@ -38,4 +38,11 @@ To configure the plugin, add the corresponding tag inside the *.xml-configuratio
 
     <MyServerPluginConfig SettingWhatever="false"/>
 
+You can now use _config in your plugin
+
+    public override void Loaded()
+    {
+        var configValue = _config.SettingWhatever;
+    }
+
 You can also configure your plugins from within the code, see "SpeedDate.Client.Spawner.Console" for an example.
