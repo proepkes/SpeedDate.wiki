@@ -38,7 +38,7 @@ To configure the plugin, add the corresponding tag inside the *.xml-configuratio
 
     <MyServerPluginConfig SettingWhatever="false"/>
 
-You can now use _config in your plugin
+You can now use _config in your plugin everywhere (except in the constructor):
 
     public override void Loaded()
     {
