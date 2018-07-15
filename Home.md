@@ -7,7 +7,7 @@ Welcome to the SpeedDate wiki! This solution consists of the following projects:
 * SpeedDate.**Server** - Handles peer-connections and dispatches messages to the server-plugins
 * SpeedDate.Server.**ServerPlugins** - All serverplugins, e.g.: Auth, Profiles, Matchmaking, Lobbies...
 * SpeedDate.Server.**Console** - The actual Server-Console-Application
-* *SpeedDate.Database.CockroachDb* - A concrete implementation of 'IDbAccess' to access a CockroachDb-Database. Acts as a resource for the servers Database-Plugin
+* SpeedDate.**Database**.*CockroachDb* - A concrete implementation of 'IDbAccess' to access a CockroachDb-Database. Acts as a resource for the servers Database-Plugin
 
 ### Client
 * SpeedDate.**Client** - Connects to the server and dispatches messages to the client-plugins
