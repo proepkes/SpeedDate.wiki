@@ -2,6 +2,7 @@ Welcome to the SpeedDate wiki! This solution consists of the following projects:
 
 ### Common
 * **SpeedDate** - Common functionality for Server and Client, like IoC-kernel and configuration-manager.
+* **SpeedDate.Database.CockroachDb** - A concrete implementation of 'IDbAccess' to access a CockroachDb-Database. Acts as a resource for the servers Database-Plugin
 
 ### Server
 * SpeedDate.**Server** - Handles peer-connections and dispatches messages to the server-plugins
