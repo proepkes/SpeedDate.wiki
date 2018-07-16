@@ -1,4 +1,4 @@
-To run SpeedDate on multiple platforms, .NET Core SDK has to be installed:
+To run SpeedDate on Linux, .NET Core SDK has to be installed:
 
 1. Follow these [instructions](https://www.microsoft.com/net/download/linux-package-manager/ubuntu18-04/sdk-current)
 1. To disable Microsoft spyware (optional): `export DOTNET_CLI_TELEMETRY_OPTOUT=1`
