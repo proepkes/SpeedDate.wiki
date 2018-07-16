@@ -19,4 +19,4 @@ Welcome to the SpeedDate wiki! This solution consists of the following projects:
 
 ### Examples
 * SpeedDate.Client.Console.**Example** - Example game-client
-* **ConsoleGame** - Example game-server
+* **ConsoleGameServer.Example** - Example game-server
