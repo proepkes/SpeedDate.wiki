@@ -7,4 +7,4 @@ Copy & run the server:
 1. Copy the directory `SpeedDate.Server.Console` to the server (for example with WinSCP)
 1. Open a remote shell and `cd` to the directory
 1. Enter `dotnet SpeedDate.Server.Console.dll`
-1. Congratulations, you are now running the fully-featured SpeedDate Masterserver on DigitalOcean (or any other VPS)
+1. Congratulations, you are now running the fully-featured SpeedDate Masterserver on your VPS
