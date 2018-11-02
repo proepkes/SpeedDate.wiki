@@ -30,7 +30,7 @@ Right-click on project "**SpeedDate.Client.Spawner.Console**" and select "**Publ
 
 ## 3. Build the Game-executable
 
-Build project "**ConsoleGame**", this can be replaced by your own Game later on
+Build project "**SpeedDate.Client.Console.Example**", this can be replaced by your own Game later on
 
 ![Build game](https://i.imgur.com/UUt0ouC.png)
 
