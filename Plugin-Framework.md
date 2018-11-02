@@ -23,7 +23,7 @@ Create a new class that inherits from **SpeedDateClientPlugin**:
 
 ## Overwrite "Loaded"-method
 
-ServerPlugins have access to the field **Server** and ClientPlugins have access to the field **Client** to register message-handlers or subscribe to their events. Any fields that are injected by the [Inject]-attribute will not be initialized before **Loaded** was not called, so do **NOT** use them in the constructor. **It is good practice to avoid any constructor-logic for plugins.**
+ServerPlugins have access to the field **Server** and ClientPlugins have access to the field **Client** to register message-handlers or subscribe to their events. Any fields that are injected by the [Inject]-attribute will not be initialized before **Loaded** was called, so do **NOT** use them in the constructor. **It is good practice to avoid any constructor-logic for plugins.**
 
 Example for a ServerPlugin:
 
