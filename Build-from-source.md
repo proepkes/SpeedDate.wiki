@@ -28,11 +28,9 @@ Right-click on project "**SpeedDate.Server.Console**" and select "**Publish...**
 
 Right-click on project "**SpeedDate.Client.Spawner.Console**" and select "**Publish...**", then click the **Publish**-button
 
-## 3. Build the Game-executable
+## 3. Build the Gameserver-binary
 
-Build project "**ConsoleGameServer.Example**", this can be replaced by your own Gameserver later on
-
-![Build game](https://i.imgur.com/UUt0ouC.png)
+Repeat the last step for project "**ConsoleGameServer.Example**", this can be replaced by your own Gameserver later on
 
 Adjust the path to the game-executable inside "**SpawnerConfig.xml**"
 
