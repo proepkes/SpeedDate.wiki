@@ -9,14 +9,14 @@ The EchoPlugin provides a simple examples which echoes and incoming string back 
 ## Instantiate a server with configuration-file
 
     var server = new SpeedDateServer();
-    server.Started += () => { /* server ready, dome something */}; 
+    server.Started += () => { /* server ready, do something */}; 
     server.Start(new FileConfigProvider("ServerConfig.xml")); 
 
 
 ## Instantiate a client with configuration-file
 
     var client = new SpeedDateClient();
-    client.Started += () => { /* client connected, dome something */}; 
+    client.Started += () => { /* client connected, do something */}; 
     client.Start(new FileConfigProvider("ClientConfig.xml"));
  
 
